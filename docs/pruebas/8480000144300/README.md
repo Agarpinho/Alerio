@@ -1,4 +1,4 @@
-# Evidencia de viabilidad — 8480000144300
+# Evidencia de viabilidad — 8480000144300-Palomitas
 
 - **Producto:** Galletas con canela (500 g) — Mercadona
 - **API Open Food Facts:** Sí (ES/PT/EN), `complete: 0`, `allergens_tags` incluye `en:milk`, última edición `2026-09-30`
