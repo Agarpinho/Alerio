@@ -1,4 +1,4 @@
-# Evidencia de viabilidad — 8480000348227
+# Evidencia de viabilidad — 8480000348227-Palomitas
 
 - **Producto:** Palomitas de maíz para microondas con sal (3 × 90 g) — Mercadona
 - **API Open Food Facts:** Sí (ES/EN/PT), `complete: 0`, última edición `2026-09-24`
