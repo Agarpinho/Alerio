@@ -1,4 +1,4 @@
-# Evidencia de viabilidad — 8480000391094
+# Evidencia de viabilidad — 8480000391094-Zumo
 
 - **Producto:** Bebida de zumo de frutas (piña, manzana y naranja, 2 L) — Mercadona
 - **API Open Food Facts:** Sí (ES), `complete: 0`, última edición `2026-09-30`
